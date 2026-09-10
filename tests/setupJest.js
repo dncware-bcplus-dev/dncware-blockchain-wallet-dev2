@@ -1,4 +1,4 @@
-// Copyright (c) 2025 Toshiba Digital Solutions Corporation.
+// Copyright (c) 2025-2026 Toshiba Corporation.
 // This source code is licensed under the MIT license.
 
 // Jest setup for Node.js environment tests
